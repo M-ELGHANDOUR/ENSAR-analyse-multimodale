@@ -1,0 +1,19 @@
+[project]
+name = "ensar-analyse-multimodale"
+version = "1.0.0"
+description = "Application Streamlit d'analyse multimodale (CSV, texte, images) — projet ENSAR, science des données."
+authors = [{ name = "M.E" }, { name = "L.C" }, { name = "Y.O" }]
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.ruff]
+line-length = 125
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]  # longueur gérée par `ruff format` ; typographie française voulue
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::SyntaxWarning", "ignore::UserWarning"]

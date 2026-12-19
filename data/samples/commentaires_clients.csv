@@ -1,0 +1,73 @@
+id,date,canal,commentaire,categorie
+1,2025-11-15,Chat,Je n'arrive pas à télécharger ma facture depuis l'espace client.,Paiement
+2,2025-11-17,Réseaux sociaux,J'aimerais changer l'adresse de livraison de ma commande en cours.,Demande
+3,2025-10-27,Réseaux sociaux,"I was charged twice for the same order, please refund me.",Paiement
+4,2025-10-31,E-mail,"Pas terrible, assez décevant par rapport au prix.",Commentaire
+5,2025-10-15,E-mail,"Service client très réactif et aimable, merci beaucoup.",Commentaire
+6,2025-10-28,Formulaire,Existe-t-il un tutoriel pour paramétrer les droits des utilisateurs ?,Compréhension d'outil
+7,2025-10-15,Réseaux sociaux,Comment renvoyer un article qui ne me convient pas ?,Retour
+8,2025-10-26,Réseaux sociaux,How do I reset my password from the mobile app?,Compréhension d'outil
+9,2025-10-09,E-mail,"J'ai été prélevé deux fois ce mois-ci, je demande un remboursement.",Paiement
+10,2025-11-06,Chat,J'aimerais une explication sur les frais de dossier.,Explication
+11,2025-10-15,Réseaux sociaux,Why was my account locked without any notice?,Explication
+12,2025-11-13,E-mail,Comment configurer les notifications par e-mail ?,Compréhension d'outil
+13,2025-11-01,Formulaire,"Merci pour l'explication claire de votre conseillère, tout est réglé.",Explication
+14,2025-11-23,Chat,"Paiement accepté rapidement, rien à redire.",Paiement
+15,2025-10-14,E-mail,"Le virement a bien été effectué hier, merci de confirmer la réception.",Paiement
+16,2025-10-17,E-mail,"J'ai reçu la mauvaise taille, je souhaite un échange.",Retour
+17,2025-10-15,Formulaire,"Toujours pas remboursé après trois semaines, c'est scandaleux.",Paiement
+18,2025-11-07,Réseaux sociaux,Pouvez-vous préciser ce que couvre la garantie exactement ?,Explication
+19,2025-10-07,E-mail,"Arnaque totale : article défectueux et retour refusé, je porte plainte.",Retour
+20,2025-11-11,Chat,"Expérience catastrophique, plus jamais chez vous.",Commentaire
+21,2025-11-19,E-mail,Pourquoi le délai de livraison est-il passé de 2 à 7 jours ?,Explication
+22,2025-11-10,Formulaire,Que signifie le statut « en attente de validation » ?,Explication
+23,2025-10-09,Réseaux sociaux,Je ne comprends pas la raison du refus de ma demande.,Explication
+24,2025-10-30,Réseaux sociaux,Comment utiliser la fonction d'export en Excel ?,Compréhension d'outil
+25,2025-11-02,Chat,"Interface claire et intuitive, bravo à l'équipe.",Compréhension d'outil
+26,2025-10-24,Chat,"J'ai besoin d'un duplicata de ma carte membre, merci.",Demande
+27,2025-10-28,Chat,"Je n'arrive pas à me connecter, le mot de passe n'est pas reconnu.",Compréhension d'outil
+28,2025-11-15,Réseaux sociaux,"Retour accepté sans difficulté, merci pour votre réactivité.",Retour
+29,2025-11-20,Chat,"Le paiement par carte bancaire ne passe pas, c'est inadmissible !",Paiement
+30,2025-10-19,E-mail,Le tarif étudiant n'a pas été appliqué sur ma commande.,Paiement
+31,2025-10-20,Réseaux sociaux,Pourquoi le prix de l'abonnement a augmenté sans prévenir ?,Paiement
+32,2025-10-13,E-mail,"Le service client est nul, aucune réponse depuis deux semaines.",Commentaire
+33,2025-10-25,Réseaux sociaux,Pouvez-vous m'envoyer la copie de mon contrat s'il vous plaît ?,Demande
+34,2025-11-02,E-mail,"L'article reçu est abîmé, je demande un échange.",Retour
+35,2025-11-12,Formulaire,"Échange effectué rapidement, parfait.",Retour
+36,2025-10-17,Chat,Est-il possible d'avoir un rendez-vous avec un conseiller cette semaine ?,Demande
+37,2025-10-13,Formulaire,Pourquoi n'ai-je reçu aucune réponse à mon dernier message ?,Explication
+38,2025-10-02,Chat,C'est correct sans plus.,Commentaire
+39,2025-10-06,Chat,"Super expérience, je recommande vivement !",Commentaire
+40,2025-10-04,Chat,Je n'ai toujours pas reçu le remboursement de mon retour.,Retour
+41,2025-10-13,Réseaux sociaux,Puis-je retourner un produit acheté en magasin sur le site ?,Retour
+42,2025-11-11,E-mail,"Équipe au top, toujours à l'écoute.",Commentaire
+43,2025-11-16,E-mail,Could you please send me the invoice in English?,Demande
+44,2025-11-28,E-mail,C'est quoi exactement l'option « sérénité » ?,Explication
+45,2025-11-02,Formulaire,"Produit défectueux dès la première utilisation, très déçu.",Retour
+46,2025-10-28,Formulaire,Pourquoi ma commande est-elle encore en préparation après dix jours ?,Explication
+47,2025-11-23,Formulaire,Merci de me rappeler au numéro indiqué dans mon dossier.,Demande
+48,2025-10-09,E-mail,L'étiquette de retour n'était pas dans le colis.,Retour
+49,2025-11-07,Réseaux sociaux,"Le prélèvement automatique a échoué, que dois-je faire ?",Paiement
+50,2025-11-19,Réseaux sociaux,Serait-il possible d'obtenir une attestation pour ma mutuelle ?,Demande
+51,2025-10-31,Réseaux sociaux,"Je voudrais modifier mon rendez-vous de jeudi, est-ce possible ?",Demande
+52,2025-10-16,Réseaux sociaux,"Bonjour, je voudrais recevoir un devis pour 3 licences supplémentaires.",Demande
+53,2025-11-07,Chat,Le menu des paramètres est vraiment compliqué à trouver.,Compréhension d'outil
+54,2025-11-29,Formulaire,Je souhaite résilier mon abonnement à la fin du mois.,Demande
+55,2025-10-15,Chat,"Le colis est arrivé cassé, je veux le retourner.",Retour
+56,2025-11-03,Formulaire,Je souhaite ajouter un utilisateur à notre compte entreprise.,Demande
+57,2025-10-04,Chat,L'application ne fonctionne plus depuis la mise à jour.,Compréhension d'outil
+58,2025-10-14,Formulaire,Où se trouve le bouton pour partager un tableau de bord ?,Compréhension d'outil
+59,2025-11-16,Réseaux sociaux,Très bon produit mais livraison trop lente.,Commentaire
+60,2025-10-30,Formulaire,Pouvez-vous m'expliquer la différence entre les deux offres ?,Explication
+61,2025-10-12,Réseaux sociaux,Le logiciel plante dès que j'importe un fichier volumineux.,Compréhension d'outil
+62,2025-10-21,Réseaux sociaux,"L'outil est très lent depuis ce matin, c'est inutilisable.",Compréhension d'outil
+63,2025-10-08,E-mail,"Great service, I love this app!",Commentaire
+64,2025-11-16,Réseaux sociaux,Pourriez-vous activer l'option premium sur mon compte ?,Demande
+65,2025-11-26,Réseaux sociaux,"Je suis satisfait de mon achat, conforme à la description.",Commentaire
+66,2025-10-07,Chat,Ma facture de mars indique un montant erroné.,Paiement
+67,2025-10-15,Formulaire,"The item arrived damaged, how can I return it?",Retour
+68,2025-11-21,Formulaire,"Remboursement reçu en 48 h, service impeccable.",Paiement
+69,2025-11-22,Réseaux sociaux,"Bof, rien d'exceptionnel.",Commentaire
+70,2025-11-16,Réseaux sociaux,Je ne comprends pas pourquoi mon compte a été suspendu.,Explication
+71,2025-11-12,E-mail,"Ce n'est pas mal du tout, je suis agréablement surpris.",Commentaire
+72,2025-11-21,E-mail,Comment faire pour importer mes contacts depuis un CSV ?,Compréhension d'outil

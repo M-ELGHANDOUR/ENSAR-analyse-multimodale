@@ -1,0 +1,24 @@
+# Dépendances d'exécution (Python 3.11 – 3.13). Versions testées le 19/12/2026.
+streamlit>=1.50,<2
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+plotly>=5.22
+openpyxl>=3.1
+charset-normalizer>=3.3
+
+# Texte
+vaderSentiment>=3.3.2
+vaderSentiment-fr>=1.3.4
+langdetect>=1.0.9
+stop-words>=2018.7.23
+nltk>=3.8
+pyphen>=0.14
+Unidecode>=1.3
+wordcloud>=1.9.3
+
+# Images (version « headless » : pas de dépendance graphique sur le serveur ;
+# « contrib » : inclut dnn_superres pour la super-résolution optionnelle)
+Pillow>=10.3
+opencv-contrib-python-headless>=4.9

@@ -1,0 +1,9 @@
+La science des données au service de la décision
+
+La science des données réunit la statistique, l'informatique et la connaissance du métier. Son objectif est simple à énoncer : transformer des données brutes en informations utiles pour décider. Dans la pratique, le travail commence presque toujours par une étape ingrate mais essentielle, le nettoyage. Des valeurs manquantes, des doublons ou des formats incohérents suffisent à fausser une analyse entière.
+
+Vient ensuite l'exploration. Les statistiques descriptives et les visualisations permettent de comprendre la distribution des variables, de repérer des valeurs aberrantes et de formuler des hypothèses. Un bon graphique vaut souvent mieux qu'un long tableau, à condition d'être lisible et honnête.
+
+La modélisation n'arrive qu'après. Un modèle n'est utile que s'il est évalué correctement : validation croisée, jeu de test séparé et comparaison avec une référence naïve. Sans cela, on risque de présenter comme une réussite ce qui n'est qu'un hasard.
+
+Enfin, la communication des résultats compte autant que le reste. Une application interactive, comme celle-ci, permet aux décideurs d'explorer eux-mêmes les données. C'est passionnant, exigeant, et parfois frustrant lorsque les données sont de mauvaise qualité. Mais c'est aussi ce qui rend ce métier si stimulant !

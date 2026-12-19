@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+ruff>=0.6
+scikit-image>=0.22  # uniquement pour régénérer les images d'exemple (scripts/generate_samples.py)
