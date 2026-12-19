@@ -48,7 +48,7 @@ def test_csv_page_with_sample_and_model():
 
 def test_text_page_with_samples():
     batch = {"df": pd.read_csv(SAMPLES / "commentaires_clients.csv"), "name": "commentaires"}
-    at = _run("text_view", {"single_text": (SAMPLES / "texte_exemple.txt").read_text(), "batch": batch})
+    at = _run("text_view", {"single_text": (SAMPLES / "texte_exemple.txt").read_text(encoding="utf-8"), "batch": batch})
     _assert_clean(at)
     assert any(m.label == "Critiques" for m in at.metric)
     for method in ["Apprentissage supervisé", "Découverte de thèmes"]:

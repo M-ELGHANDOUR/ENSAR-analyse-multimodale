@@ -387,14 +387,13 @@ def _batch_source(prefix: str) -> dict | None:
             if st.button("Valider", key=f"{prefix}_paste_ok") and pasted.strip():
                 df = pd.DataFrame({"commentaire": [ln.strip() for ln in pasted.splitlines() if ln.strip()]})
                 name = "texte collé"
-        elif mode == "Exemple":
-            if st.button(
-                "Charger les 72 commentaires clients d'exemple",
-                key=f"{prefix}_sample",
-                icon=":material/dataset:",
-                type="primary",
-            ):
-                df, name = pd.read_csv(SAMPLE_COMMENTS), SAMPLE_COMMENTS.name
+        elif mode == "Exemple" and st.button(
+            "Charger les 72 commentaires clients d'exemple",
+            key=f"{prefix}_sample",
+            icon=":material/dataset:",
+            type="primary",
+        ):
+            df, name = pd.read_csv(SAMPLE_COMMENTS), SAMPLE_COMMENTS.name
         if df is not None and not df.empty:
             st.session_state["batch"] = {"df": df.reset_index(drop=True), "name": name}
             st.rerun()

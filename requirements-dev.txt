@@ -1,4 +1,4 @@
 -r requirements.txt
 pytest>=8
-ruff>=0.6
+ruff==0.17.8  # version figée : une nouvelle règle ne doit pas casser le CI sans prévenir
 scikit-image>=0.22  # uniquement pour régénérer les images d'exemple (scripts/generate_samples.py)
